@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Harsh Dixit 👋</h1>
 
 <p align="center">
-  <b>AI/ML engineer in the making · Final-year B.Tech CSE at Galgotias University · 450+ LeetCode problems solved</b>
+  <b>Generative AI and machine learning · Final-year B.Tech CSE at Galgotias University · 450+ LeetCode problems solved</b>
 </p>
 
 <p align="center">
-  I build AI applications in Python, solve DSA problems in C++, and measure what I build.<br>
-  <b>Looking for AI/ML engineering roles, graduating 2027.</b>
+  I build generative AI applications in Python, solve DSA problems in C++, and measure what I build.<br>
+  <b>Looking for AI/ML and generative AI engineering roles, graduating 2027.</b>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 ## 👨‍💻 About me
 
 - 🎓 B.Tech in Computer Science & Engineering, **Galgotias University** (2023–2027)
-- 🤖 Hands-on with **RAG pipelines, MCP servers and conversational AI**
+- ✨ Hands-on with **generative AI**: RAG pipelines, LLM applications, MCP servers and chatbots
 - 🧠 Foundation in **deep learning and NLP**: neural networks, sequence models and transformers
 - 🧩 Regular problem solver, with an **88-day best streak** on LeetCode
 - 📍 Greater Noida, India
@@ -53,6 +53,22 @@
 I also compete on **Codeforces, CodeChef and AtCoder**.
 
 <sub>The card updates by itself. Table figures are from LeetCode and Codolio, December 2026.</sub>
+
+---
+
+## ✨ Generative AI
+
+| What I work on | Where I've used it |
+|---|---|
+| **Retrieval-augmented generation (RAG)** | [DocuMind 2.0](https://github.com/dixitharsh-arch/documind2): hybrid search, reranking and answers with sources |
+| **LLM pipelines** | DocuMind 2.0, with LangGraph and a relevance check |
+| **LLM evaluation** | DocuMind 2.0, with RAGAS and LangSmith tracing |
+| **Tool use with MCP** | [Claude Terminal MCP Server](https://github.com/dixitharsh-arch/claude-terminal-mcp) |
+| **Structured output** | [Movie Information Extractor](https://github.com/dixitharsh-arch/movie-extractor-app): JSON checked with Pydantic |
+| **Voice and multilingual chat** | [College Voice Chatbot](https://github.com/dixitharsh-arch/CollegeChatbot), in 13 languages |
+| **Prompt engineering** | [Chameleon Chat](https://github.com/dixitharsh-arch/chameleon_chat): a chatbot with any personality you choose |
+
+**Models and APIs used:** OpenAI · Google Gemini · Llama 3 on Groq · Mistral AI
 
 ---
 
@@ -123,7 +139,7 @@ A neural network that estimates whether a bank customer will leave, reaching 85.
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**AI and LLMs**
+**Generative AI and LLMs**
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
